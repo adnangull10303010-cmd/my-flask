@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">adnangull contact</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Khushamdeed!</h1>
+        <p>Yeh meri pehli professional website hai jo coding se bani hai.</p>
+    </header>
+
+    <div class="container">
+        <div class="form-card">
+            <h2>Humsay Rabta Karein</h2>
+            <form id="contactForm">
+                <input type="text" id="userName" placeholder="Apna Naam Likhein" required>
+                <input type="email" id="userEmail" placeholder="Apna Email Likhein" required>
+                <input type="password" id="userPassword" placeholder="Apna Password Likhein" required>
+                <textarea id="userMsg" rows="4" placeholder="Apna Paigham Likhein..." required></textarea>
+                <button type="submit" id="submitBtn">Send Message</button>
+            </form>
+            <p id="feedback"></p>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
